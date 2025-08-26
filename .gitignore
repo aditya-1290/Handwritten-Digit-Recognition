@@ -1,0 +1,8 @@
+__pycache__/
+*.csv
+*.xlsx
+*.zip
+*.tar.gz
+*.joblib
+*.h5
+*.model
